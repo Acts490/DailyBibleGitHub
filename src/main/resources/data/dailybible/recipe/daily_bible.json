@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "dailybible:golden_cross"
+  ],
+  "result": {
+    "count": 1,
+    "id": "dailybible:daily_bible"
+  }
+}

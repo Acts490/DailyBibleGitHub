@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "dailybible",
+	"version": "${version}",
+	"name": "dailybible",
+	"description": "Simple mod that adds daily bible verses into Minecraft with a craftable bible!",
+	"authors": [
+		"PEANUTBRAIN1"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/dailybible/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"daily.bible.Dailybible"
+		],
+		"client": [
+			"daily.bible.DailybibleClient"
+		],
+		"fabric-datagen": [
+			"daily.bible.DailybibleDataGenerator"
+		]
+	},
+	"mixins": [
+		"daily-bible.mixins.json",
+		{
+			"config": "daily-bible.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
